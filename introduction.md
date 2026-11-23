@@ -17,7 +17,7 @@ It is suitable for scanning densely placed items like lab tubes or inventory box
 
 * Boost worker productivity with high scanning efficiency
 * Reduce human errors with visual feedback
-* Handle challenging conditions with 100% read rate
+* Handle challenging conditions with 99%+ read rate
 
 Demo video:
 
