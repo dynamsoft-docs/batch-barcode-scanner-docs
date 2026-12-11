@@ -3,7 +3,7 @@ layout: default-layout
 title: Release Notes of iOS App
 keywords: Release Notes, iOS
 breadcrumbText: Release Notes of iOS App
-description: Release Notes of Dynamsoft Batch Barcode Scanner Android App
+description: Release Notes of Dynamsoft Batch Barcode Scanner iOS App
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 noTitleIndex: true
