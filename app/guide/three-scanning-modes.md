@@ -3,7 +3,7 @@ layout: default-layout
 title: Three Scanning Modes
 keywords: guide, scanning mode
 breadcrumbText: Three Scanning Modes
-description: This page introduces how to perform a basic batch barcode scan.
+description: This page introduces the three scanning modes of Batch Barcode Scanner.
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 noTitleIndex: true
