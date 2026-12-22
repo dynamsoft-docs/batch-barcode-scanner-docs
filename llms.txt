@@ -1,0 +1,28 @@
+---
+layout: null
+sitemap: false
+---
+
+# Dynamsoft Batch Barcode Scanner - Mobile App (v3.x)
+
+> This Layer URL: https://www.dynamsoft.com/batch-barcode-scanner/docs/
+
+This documentation covers Dynamsoft Batch Barcode Scanner v3.x, a batch barcode scanning app for Android and iOS. It is an app, and it does not provide SDK APIs.
+
+## LLM Guidance
+
+- The app scans barcodes across multiple frames or photos. Its scanning modes are Field of View (the default), Snap & Scan, and Panorama.
+- Currently, only Android and iOS are supported. An SDK version is not planned for now.
+- To use the results in another workflow, export them to the local file system, a cloud platform, or the system share sheet.
+- Configure the app on its settings page. For more options, import a JSON template. JSON templates have three types of parameters: camera and UI (`CameraAndUITemplates`), batch scanning (`BatchScanTemplates`), and barcode reading (`CaptureVisionTemplates` and other top-level keys, such as `BarcodeReaderTaskSettingOptions`). The settings page takes priority over the template.
+
+## Related Layers
+
+**Core Concepts & Parameter Layer (for `CaptureVisionTemplates`):**
+- Parameter & Architecture Reference: https://www.dynamsoft.com/capture-vision/docs/core/llms.txt
+- Barcode Knowledge Base: https://www.dynamsoft.com/barcode-reader/docs/core/llms.txt
+
+## Pages
+
+{% for article in site.pages %}{% if article.title and article.url != '/search.html' %}{% unless article.ignore %}{% assign link = article.url | relative_url | replace: '.html', '.md' %}{% assign last_char = link | slice: -1 %}{% if last_char == '/' %}{% assign link = link | append: 'index.md' %}{% endif %}- [{{article.title}}](https://www.dynamsoft.com{{ link }}): {{ article.description }}{% endunless %}{% endif %}
+{% endfor %}
