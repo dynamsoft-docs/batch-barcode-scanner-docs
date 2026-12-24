@@ -25,7 +25,7 @@ The app provides three core scanning modes, each tailored for different workflow
 
   A more advanced mode which stitches multiple photos into a single composite image. Best for codes extending beyond a single camera frame.
 
-We've introduced the usage of the FOV Mode in [introduction](/introduction.md). Let's learn how to use the two extra modes.
+We've introduced the usage of the FOV Mode in [Start Your First Scan](/app/guide/first-scan.md). Let's learn how to use the two extra modes.
 
 > [!NOTE]  
 > The Snap & Scan and Panorama modes require login.

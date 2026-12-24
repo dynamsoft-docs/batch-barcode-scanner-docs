@@ -12,7 +12,7 @@ noTitleIndex: true
 
 # Samples
 
-There are some samples we've created to help you integrate the Batch Barcode Scanner turn-in app into your workflow. You can find the source code on GitHub: <https://github.com/Dynamsoft/batch-barcode-scanner-samples/>
+There are some samples we've created to help you integrate the Batch Barcode Scanner turnkey app into your workflow. You can find the source code on GitHub: <https://github.com/Dynamsoft/batch-barcode-scanner-samples/>
 
 ## Android Samples
 

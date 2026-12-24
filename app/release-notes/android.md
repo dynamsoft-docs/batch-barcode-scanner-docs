@@ -34,7 +34,7 @@ Fixed the parsing of `ScanRegion` in JSON templates.
 ## 3.0.1 (06/16/2026)
 
 * Improved UI to make usage easier to understand.
-* Added an "Encode Video Decoding" setting.
+* Added an "Enable Video Decoding" setting.
 
 ## 3.0.0 (05/20/2026)
 
