@@ -14,7 +14,7 @@ noTitleIndex: true
 
 * What platforms does Batch Barcode Scanner support?
 
-   Currently, only Android and iOS are supported. If you would like to use it on desktop or web, please [contact support](support@dynamsoft.com).
+   Currently, only Android and iOS are supported. If you would like to use it on desktop or web, please [contact support](mailto:support@dynamsoft.com).
 
 * Will there be an SDK version?
 
