@@ -3,7 +3,7 @@ layout: default-layout
 title: Troubleshooting
 keywords: Troubleshooting, Errors
 breadcrumbText: Troubleshooting
-description: This page guide you on troubleshooting issues when using the Dynamsoft Batch Barcode Scanner APP.
+description: This page guides you through troubleshooting issues when using the Dynamsoft Batch Barcode Scanner APP.
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 noTitleIndex: true

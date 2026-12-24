@@ -59,8 +59,8 @@ The batch scanning settings are available under `BatchScanTemplates`.
 | [`BarcodeTextRegExPattern`](#barcodetextregexpattern) | The regular expression pattern used to filter the barcodes. |
 | [`ResultOutputSettings`](#resultoutputsettings) | Result output settings. |
 | [`SectionLayoutOptions`](#sectionlayoutoptions) | Defines the layout sections with their layout analysis mode and maximum number of barcodes. |
-| [`AutoStopOption`](#autostopoption) | Definds whether to stop scanning automatically and when to auto-stop. |
-| [`ARCorrectionLevel`](#arcorrectionlevel) | A higher level means the algorithm will spend more efforts on correcting the AR data. |
+| [`AutoStopOption`](#autostopoption) | Defines whether to stop scanning automatically and when to auto-stop. |
+| [`ARCorrectionLevel`](#arcorrectionlevel) | A higher level means the algorithm will spend more effort on correcting the AR data. |
 | [`DuplicationCorrectionOption`](#duplicationcorrectionoption) | Determines how the algorithm deals with the duplicated barcodes. |
 | [`EnableOutputFrameMappedResult`](#enableoutputframemappedresult) | Whether to map the result coordinates from panoramic image to the video frame. |
 | [`EnableOutputPreviewPanorama`](#enableoutputpreviewpanorama) | Whether to enable result preview when scanning. |
@@ -82,7 +82,7 @@ Specifies a name of the `CaptureVisionTemplate`. A `CaptureVisionTemplate` defin
 
 ### BarcodeFormatIds
 
-Defines which formats are output in the final result. If the format of the recognized barcodes don't match this pattern, their status will be set to "RecognizedNonTarget".
+Defines which formats are output in the final result. If the format of the recognized barcodes doesn't match this pattern, their status will be set to "RecognizedNonTarget".
 
 **Type**
 
@@ -98,7 +98,7 @@ Each element of the array should be one of the enum BarcodeFormat.
 
 ### BarcodeTextRegExPattern
 
-The regular expression pattern used to filter the barcodes. If the text of the recognized barcodes don't match this pattern, their status will be set to "RecognizedNonTarget".
+The regular expression pattern used to filter the barcodes. If the text of the recognized barcodes doesn't match this pattern, their status will be set to "RecognizedNonTarget".
 
 ### ResultOutputSettings
 
@@ -254,7 +254,7 @@ int
 
 ### AutoStopOption
 
-Definds whether to stop scanning automatically and when to auto-stop.
+Defines whether to stop scanning automatically and when to auto-stop.
 
 #### AutoStopMode
 
@@ -275,7 +275,7 @@ String
 
 "ASM_OFF"
 
-#### CheckFramesCount": 8
+#### CheckFramesCount
 
 The number of frames to check for auto-stop when the mode `ASM_MAX_BARCODES_COUNT_REACHED` is specified.
 
@@ -293,7 +293,7 @@ int
 
 ### ARCorrectionLevel
 
-A higher level means the algorithm will spend more efforts on correcting the AR data.
+A higher level means the algorithm will spend more effort on correcting the AR data.
 
 **Type**
 
@@ -379,8 +379,6 @@ int
 
 1
 
-### Name
-
 ### MinLocalizedBarcodeConfidence
 
 The minimum confidence level of the localized barcodes.
@@ -410,7 +408,7 @@ int
 [0,9]
 
 0: Not perspective
-5: Normaly perspective
+5: Normal perspective
 9: Seriously perspective
 
 **Default Value**
@@ -437,7 +435,7 @@ Range
 
 #### ScaleRatio
 
-The scale down ratio of the preview image (comparing with the size of the video frame).
+The scale down ratio of the preview image (compared with the size of the video frame).
 
 **Type**
 
@@ -453,7 +451,7 @@ int
 
 ### StitchLevel
 
-Determines the how much effort to spend on stitching the video frames.
+Determines how much effort to spend on stitching the video frames.
 
 **Type**
 
@@ -496,7 +494,7 @@ Determines how the program allocate the thread. 0 is required for web platform. 
 
 ### UniqueBarcodeFormatIds
 
-If there exist duplicated barcodes, this option will be used to determine which barcode Formats are unique.
+If there exist duplicated barcodes, this option will be used to determine which barcode formats are unique.
 
 **Type**
 

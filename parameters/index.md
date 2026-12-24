@@ -1,7 +1,7 @@
 ---
 layout: default-layout
-title: CaptureVisionTemplate
-description: The CaptureVisionTemplate of Dynamsoft Batch Barcode Scanner
+title: Parameters
+description: The parameters of Dynamsoft Batch Barcode Scanner
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 noTitleIndex: false

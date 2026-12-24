@@ -3,7 +3,7 @@ layout: default-layout
 title: Customization
 keywords: Customization
 breadcrumbText: Customization
-description: This demostrates how to get your scanner customized.
+description: This demonstrates how to get your scanner customized.
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 noTitleIndex: true
@@ -11,7 +11,7 @@ noTitleIndex: true
 
 # Get Your Scanner Customized
 
-The scanning experience in **Dynamsoft Batch Barcode Scanner** is fully customizable. Open the settings page, you can configure it in several aspects, for example:
+The scanning experience in **Dynamsoft Batch Barcode Scanner** is fully customizable. Open the settings page, and you can configure it in several aspects, for example:
 
 * Camera
 * Scanning
@@ -24,7 +24,7 @@ The scanning experience in **Dynamsoft Batch Barcode Scanner** is fully customiz
 | --------- | ----------- |
 | Resolution | The resolution of the camera preview. |
 | Camera Type | Available for iOS, where you can select which camera to use. |
-| Enable Video Decoding | Enable video decoding to provide live visual feedback. The barcodes decoded from the live video can also be used for the final result. It is enabled by default. Turn off this to save battery. |
+| Enable Video Decoding | Enable video decoding to provide live visual feedback. The barcodes decoded from the live video can also be used for the final result. It is enabled by default. Turn this off to save battery. |
 
 ## Scanning
 
@@ -55,11 +55,11 @@ The scanning experience in **Dynamsoft Batch Barcode Scanner** is fully customiz
 
 ## Import and Export
 
-You can import and export the settings in JSON. The JSON template has more options and the settings specified with the UI has higher priority.
+You can import and export the settings in JSON. The JSON template has more options and the settings specified with the UI have higher priority.
 
 You can [contact support](mailto:support@dynamsoft.com) to specify the default template for your account.
 
-After the templates are set for your account, you can select which template (scenario) to use on home page (e.g. Scan 2D in the screenshot).
+After the templates are set for your account, you can select which template (scenario) to use on the home page (e.g. Scan 2D in the screenshot).
 
 ![scenario](/assets/images/guide/scenario.jpg){:width="215"}
 

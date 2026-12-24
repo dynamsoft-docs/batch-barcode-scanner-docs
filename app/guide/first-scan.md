@@ -17,7 +17,7 @@ Follow these steps to perform a basic batch barcode scan. We are using screensho
 
    ![home](/assets/images/guide/home.jpg){:width="215"}
    
-2. Enter Field of View (FOV) scanning mode, press the shutter button to capture a photo and start scanning. The app will show the decoding result from the captured photo. Press "Continue" to scan more barcodes.
+2. Enter Field of View (FOV) scanning mode, and press the shutter button to capture a photo and start scanning. The app will show the decoding result from the captured photo. Press "Continue" to scan more barcodes.
 
    ![fov start](/assets/images/guide/fov-start.jpg){:width="215"} ![fov initial result](/assets/images/guide/fov-initial-decoding-result.jpg){:width="215"}
 

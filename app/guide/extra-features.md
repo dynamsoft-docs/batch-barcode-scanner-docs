@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: Extra Features
-description: Extra features Dynamsoft Batch Barcode Scanner
+description: Extra features of Dynamsoft Batch Barcode Scanner
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 noTitleIndex: true

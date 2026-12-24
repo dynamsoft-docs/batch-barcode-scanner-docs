@@ -61,7 +61,7 @@ Specifies the camera for batch barcode scanning. It is only valid for iOS.
 Specifies the resolution of the camera.
 
 - `RESOLUTION_4K`: Use 4K resolution. Read-Rate first.
-- `RESOLUTION_1080P`: USe 1080P resolution. Speed first.
+- `RESOLUTION_1080P`: Use 1080P resolution. Speed first.
 
 ### ScanRegion
 
@@ -93,7 +93,7 @@ Specifies the `BatchScanTemplate` object required by this template for batch sca
 
 Specifies whether to enable barcode reading via live camera frames. Disable it to save battery.
 
-Note: Batch Batch Scanner uses barcode reading via photo by default. If you disable this live decoding option, you can still continuously read barcodes by taking photos, but live tracking and feedbacks will not be available.
+Note: Batch Barcode Scanner uses barcode reading via photo by default. If you disable this live decoding option, you can still continuously read barcodes by taking photos, but live tracking and feedback will not be available.
 
 ### ModeSelectionComponent
 
