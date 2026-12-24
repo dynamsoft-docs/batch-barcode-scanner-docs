@@ -125,7 +125,7 @@ Supported fields:
 
 ```json
 "CSVOption": {
-  "IncludeTitles": ["INDEX", "BARCODE_TEXT", "BARCODE_FORMAT", "STATUS", "LOCATION"],
+  "IncludeTitles": ["INDEX", "BARCODE_TEXT", "BARCODE_FORMAT", "STATUS", "LOCATION"]
 }
 ```
 
@@ -157,7 +157,7 @@ Defines the color of the barcodes with the specified status or filter conditions
   },
   {
     "Status": "RecognizedNonTarget",
-    "HighlightColor": "orange",
+    "HighlightColor": "orange"
   },
   {
     "Status": null,
