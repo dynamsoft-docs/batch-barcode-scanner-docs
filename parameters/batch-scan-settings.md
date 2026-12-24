@@ -66,7 +66,7 @@ The batch scanning settings are available under `BatchScanTemplates`.
 | [`EnableOutputPreviewPanorama`](#enableoutputpreviewpanorama) | Whether to enable result preview when scanning. |
 | [`MaxOverlappingFrames`](#maxoverlappingframes) | The maximum number of overlapping frames of TTLO mode. |
 | [`MinLocalizedBarcodeConfidence`](#minlocalizedbarcodeconfidence) | The minimum confidence level of the localized barcodes. |
-| [`PerspectiveLevel`](#perspectivelevel) | Determines how much efforts to spend on correcting the perspective. |
+| [`PerspectiveLevel`](#perspectivelevel) | Determines how much effort to spend on correcting the perspective. |
 | [`PreviewImageOption`](#previewimageoption) | Defines how the preview image is output. |
 | [`StitchLevel`](#stitchlevel) | Determines how much effort to spend on stitching the video frames. |
 | [`StitchMode`](#stitchmode) | Determines the stitching mode. |
@@ -397,7 +397,7 @@ int
 
 ### PerspectiveLevel
 
-Determines how much efforts to spend on correcting the perspective.
+Determines how much effort to spend on correcting the perspective.
 
 **Type**
 
@@ -407,9 +407,9 @@ int
 
 [0,9]
 
-0: Not perspective
-5: Normal perspective
-9: Seriously perspective
+* 0: No perspective
+* 5: Normal perspective
+* 9: Serious perspective
 
 **Default Value**
 
@@ -469,9 +469,9 @@ int
 
 Determines the stitching mode.
 
-0：Panorama
-1：To-the-Start overlap
-2：To-the-Latest overlap
+* 0: Panorama
+* 1: To-the-Start overlap
+* 2: To-the-Latest overlap
 
 **Type**
 
