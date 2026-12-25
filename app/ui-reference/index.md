@@ -15,7 +15,7 @@ noTitleIndex: true
 
 | Icon | Description |
 | --------- | ----------- |
-| ![auto capture](/assets/images/guide/icon/auto_capture.svg) | Auto capture at fixed interval. |
+| ![auto capture](/assets/images/guide/icon/auto_capture.svg) | Auto capture at a fixed interval. |
 | ![watchlist](/assets/images/guide/icon/watchlist.svg)             | Set barcodes in the watchlist. |
 | ![flashlight](/assets/images/guide/icon/flashlight.svg){:height="23"}{:width="24"}     | Toggle flashlight. |
 | ![beep](/assets/images/guide/icon/beep.svg)                 | Beep after successful scanning. |

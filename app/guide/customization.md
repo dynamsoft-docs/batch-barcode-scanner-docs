@@ -3,7 +3,7 @@ layout: default-layout
 title: Customization
 keywords: Customization
 breadcrumbText: Customization
-description: This demonstrates how to get your scanner customized.
+description: This page demonstrates how to get your scanner customized.
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 noTitleIndex: true

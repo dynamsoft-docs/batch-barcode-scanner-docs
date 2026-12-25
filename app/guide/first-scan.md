@@ -54,12 +54,12 @@ Follow these steps to perform a basic batch barcode scan. We are using screensho
 
 | Icon | Description |
 | --------- | ----------- |
-| ![auto capture](/assets/images/guide/icon/auto_capture.svg) | Auto capture at fixed interval. |
+| ![auto capture](/assets/images/guide/icon/auto_capture.svg) | Auto capture at a fixed interval. |
 | ![watchlist](/assets/images/guide/icon/watchlist.svg)             | Set barcodes in the watchlist. |
 | ![flashlight](/assets/images/guide/icon/flashlight.svg){:height="23"}{:width="24"}     | Toggle flashlight. |
 | ![beep](/assets/images/guide/icon/beep.svg)                 | Beep after successful scanning. |
 | ![vibrate](/assets/images/guide/icon/vibrate.svg)           | Vibrate after successful scanning. |
-| ![settings](/assets/images/guide/icon/settings.svg)         | Go to settings page. |
+| ![settings](/assets/images/guide/icon/settings.svg)         | Go to the settings page. |
 | ![add](/assets/images/guide/icon/add.svg)         | Import images and barcodes. |
 | ![refresh](/assets/images/guide/icon/refresh.svg)         | Start a new scan. |
 | ![capture](/assets/images/guide/icon/capture.svg)         | Capture a photo for decoding. |

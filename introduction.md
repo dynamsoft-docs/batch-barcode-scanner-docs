@@ -3,7 +3,7 @@ layout: default-layout
 title: Introduction
 keywords: Dynamsoft Batch Barcode Scanner, introduction
 breadcrumbText: Introduction
-description: Introduction of Dynamsoft Batch Barcode Scanner
+description: Introduction to Dynamsoft Batch Barcode Scanner
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 noTitleIndex: true
