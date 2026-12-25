@@ -13,7 +13,7 @@ noTitleIndex: true
 
 Follow these steps to perform a basic batch barcode scan. We are using screenshots on Android for illustration. The iOS version's usage is similar.
 
-1. Open your app and you will see the following page.
+1. If you do not have the app, download it from the [app stores](/introduction.md#try-our-demo). Open your app and you will see the following page.
 
    ![home](/assets/images/guide/home.jpg){:width="215"}
    
@@ -39,7 +39,7 @@ Follow these steps to perform a basic batch barcode scan. We are using screensho
    ![fov result](/assets/images/guide/fov-result.jpg){:width="215"}
 
 
-   There are many export options:
+   Press "Export" to see the export options:
 
    * Save to local folder
    * Save to OneDrive

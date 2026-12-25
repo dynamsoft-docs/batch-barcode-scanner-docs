@@ -11,7 +11,7 @@ noTitleIndex: true
 
 # Get Your Scanner Customized
 
-The scanning experience in **Dynamsoft Batch Barcode Scanner** is fully customizable. Open the settings page, and you can configure it in several aspects, for example:
+The scanning experience in **Dynamsoft Batch Barcode Scanner** is fully customizable. In the camera interface, press the [settings icon](/app/guide/first-scan.md#icon-reference) to open the settings page, and you can configure it in several aspects, for example:
 
 * Camera
 * Scanning
