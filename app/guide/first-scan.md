@@ -72,5 +72,7 @@ Follow these steps to perform a basic batch barcode scan. We are using screensho
 
 Continue reading to learn other advanced scanning modes: [Three Scanning Modes](/app/guide/three-scanning-modes.md).
 
+## AR
 
+Use AR to improve the scanning experience: [AR](./ar.md).
 
