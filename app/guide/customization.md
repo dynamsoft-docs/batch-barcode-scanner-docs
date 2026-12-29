@@ -32,7 +32,6 @@ The scanning experience in **Dynamsoft Batch Barcode Scanner** is fully customiz
 | --------- | ----------- |
 | Scan Setting Name | The name of the scanning setting, which is used in the JSON template. |
 | Scan Region  | Specifies the scan region.  |
-| Stitch Level | Specifies how much effort to spend on stitching the images. |
 | Layout | Specifies what layout analysis to enable. When enabled, it can highlight potential unrecognized barcodes based on layout. For example, a 20x20 grid. It is disabled by default. |
 
 
@@ -41,7 +40,8 @@ The scanning experience in **Dynamsoft Batch Barcode Scanner** is fully customiz
 | Settings | Description |
 | --------- | ----------- |
 | Barcode Setting Name | The name of the barcode reading setting, which is used in the JSON template. |
-| Barcode Colour Options | Configure this to read inverted barcodes. |
+| Barcode Color Auto Detection | Enable this to detect the whether the barcodes are inverted. |
+| Barcode Color Options | Configure this to read inverted barcodes. It is not effective if Barcode Color Auto Detection is enabled. |
 | Barcode Decode Level  | Preset templates to control how much effort to spend on decoding barcodes.  |
 | Barcode Formats | Specifies what formats of barcode to read and output. |
 | Duplicate Filter | If enabled, it only outputs one of the many duplicate barcodes, which is suitable if one object has many barcodes with the same value. It is disabled by default. |
