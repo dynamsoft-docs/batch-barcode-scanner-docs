@@ -40,6 +40,7 @@ The camera and UI settings are available under `CameraAndUITemplates`.
 | [`Resolution`](#resolution) | Specifies the resolution of the camera. |
 | [`ScanRegion`](#scanregion) | Specifies the scan region. It reduces the scan size to improve the speed and the accuracy. |
 | [`BatchScanTemplateName`](#batchscantemplatename) | Specifies the `BatchScanTemplate` object required by this template for batch scanning with its name. |
+| [`EnableBarcodeColorAutoDetection`](#enablebarcodecolorautodetection) | Specifies whether to enable barcode color auto detection. |
 | [`EnablePhotoModeVideoDecode`](#enablephotomodevideodecode) | Specifies whether to enable barcode reading via live camera frames. |
 | [`ModeSelectionComponent`](#modeselectioncomponent) | Configures the mode selection component. |
 
@@ -89,6 +90,20 @@ Specifies the scan region with a scan region object. It reduces the scan size to
 ### BatchScanTemplateName
 
 Specifies the `BatchScanTemplate` object required by this template for batch scanning with its name.
+
+### EnableBarcodeColorAutoDetection
+
+Specifies whether to enable barcode color auto detection. If enabled, at the beginning of scanning, it detects both inverted and normal barcodes to determine if there are inverted barcodes.
+
+It is enabled by default.
+
+### BarcodeColorDetectionFrameCount
+
+Specifies the frame count for detecting barcode color. 
+
+### BarcodeColorDetectionMaxRound
+
+Specifies the max round of retry for detecting barcode color. 
 
 ### EnablePhotoModeVideoDecode
 
