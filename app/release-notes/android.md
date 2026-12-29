@@ -11,6 +11,13 @@ noTitleIndex: true
 
 # Android Release Notes
 
+## 3.1.2 (01/05/2027)
+
+* Added automatic barcode color detection, enabling reading of both normal and inverted barcodes by default.
+* Added a camera permission page to notify the user to grant camera permission.
+* Optimized account info display.
+* Improved UI text.
+
 ## 3.1.1 (10/16/2026)
 
 Fixed the parsing of `ScanRegion` in JSON templates.

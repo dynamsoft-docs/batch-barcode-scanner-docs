@@ -11,6 +11,14 @@ noTitleIndex: true
 
 # iOS Release Notes
 
+## 3.2.0 (01/05/2027)
+
+* Added AR tracking and stitching.
+* Added automatic barcode color detection, enabling reading of both normal and inverted barcodes by default.
+* Optimized account info display.
+* Improved UI text.
+
+
 ## 3.1.0 (11/04/2026)
 
 **New Features:**
