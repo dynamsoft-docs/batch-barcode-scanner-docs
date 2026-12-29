@@ -50,11 +50,12 @@ The name of the template.
 
 ### CameraType
 
-Specifies the camera for batch barcode scanning. It is only valid for iOS.
+Specifies the camera for batch barcode scanning. It is only valid for iOS. Choose `CMT_AR_PLANE_PROJECTION` to use the AR feature.
 
 - `CMT_DCE_AUTO`
 - `CMT_DCE_ULTRA_WIDE`
 - `CMT_DCE_WIDE_ANGLE`
+- `CMT_AR_PLANE_PROJECTION`
 
 ### Resolution
 
